@@ -1,0 +1,32 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "john_doe",
+      "email": "john@example.com",
+      "password": "password123",
+      "fullName": "John Doe",
+      "avatar": "https://i.pravatar.cc/150?img=12",
+      "createdAt": "2026-02-17T10:00:00Z"
+    },
+    {
+      "username": "killer",
+      "fullName": "killer bean",
+      "email": "killer@gmail.com",
+      "password": "12345678",
+      "avatar": "",
+      "createdAt": "2026-12-04T07:51:02.899Z",
+      "id": "t_jtZJRvz9o"
+    },
+    {
+      "username": "luke",
+      "fullName": "Antony",
+      "email": "lukeantony@gmail.com",
+      "password": "luke666",
+      "avatar": "",
+      "createdAt": "2026-12-05T05:40:39.514Z",
+      "id": "5-RkpDjxfvM"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
